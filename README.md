@@ -215,7 +215,19 @@ Install backend dependencies:
 ```bash
 pip install -r requirements.txt
 ```
+### 4. Create Admin Account
 
+After configuring the database connection, run the following command from the `backend` folder:
+
+```powershell
+python create_admin.py
+```
+
+Enter the Admin Name, Admin Username, and Admin Password when prompted.
+
+After successful creation, use these credentials to log in to AutoManufact Pro.
+
+**Note:** The password is securely stored as a hash in the database.
 ### 4. Database Configuration
 
 Create a MySQL database:
