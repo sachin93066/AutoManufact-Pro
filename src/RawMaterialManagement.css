@@ -1,0 +1,389 @@
+
+/* =================================
+   RAW MATERIAL MANAGEMENT
+================================= */
+
+.raw-container {
+  width: 100%;
+  color: #1e293b;
+}
+
+/* Header */
+
+.raw-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.raw-eyebrow {
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.raw-header h2 {
+  margin: 7px 0;
+  color: #172554;
+  font-size: 28px;
+  font-weight: 750;
+}
+
+.raw-header p {
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.raw-header-icon {
+  width: 65px;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e0eaff;
+  border-radius: 18px;
+  font-size: 32px;
+}
+
+/* Statistics Cards */
+
+.raw-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 28px;
+}
+
+.raw-stat-card {
+  padding: 22px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.raw-stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.07);
+}
+
+.raw-stat-card span {
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.raw-stat-card h3 {
+  margin: 10px 0 0;
+  color: #172554;
+  font-size: 27px;
+  font-weight: 750;
+}
+
+/* Form Section */
+
+.raw-form-section {
+  padding: 25px;
+  margin-bottom: 28px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+}
+
+.raw-form-section h3,
+.raw-table-heading h3 {
+  margin: 0 0 6px;
+  color: #172554;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.raw-form-section > p,
+.raw-table-heading p {
+  margin: 0 0 22px;
+  color: #64748b;
+  font-size: 13px;
+}
+
+/* Form Grid */
+
+.raw-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.raw-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.raw-field label {
+  color: #334155;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.raw-field input,
+.raw-field select {
+  width: 100%;
+  min-height: 45px;
+  padding: 11px 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  outline: none;
+  background: #ffffff;
+  color: #1e293b;
+  font-size: 13px;
+  box-sizing: border-box;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.raw-field input:focus,
+.raw-field select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.10);
+}
+
+.raw-field input::placeholder {
+  color: #94a3b8;
+}
+
+/* Submit Button */
+
+.raw-submit-btn {
+  margin-top: 22px;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 9px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.raw-submit-btn:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+.raw-submit-btn:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Success and Error Messages */
+
+.raw-success,
+.raw-error {
+  padding: 12px 15px;
+  margin-bottom: 18px;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.raw-success {
+  background: #dcfce7;
+  color: #15803d;
+  border: 1px solid #bbf7d0;
+}
+
+.raw-error {
+  background: #fee2e2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+}
+
+/* Inventory Table Section */
+
+.raw-table-section {
+  padding: 25px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+}
+
+.raw-table-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.raw-table-heading p {
+  margin-bottom: 0;
+}
+
+.raw-table-heading > span {
+  padding: 7px 12px;
+  background: #eff6ff;
+  color: #2563eb;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* Table */
+
+.raw-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.raw-table-wrapper table {
+  width: 100%;
+  min-width: 750px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.raw-table-wrapper th {
+  padding: 14px 15px;
+  background: #f8fafc;
+  color: #475569;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.raw-table-wrapper td {
+  padding: 15px;
+  color: #334155;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 13px;
+}
+
+.raw-table-wrapper tbody tr:hover {
+  background: #f8fafc;
+}
+
+.raw-table-wrapper tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Stock Status */
+
+.raw-good,
+.raw-low {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.raw-good {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.raw-low {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+/* Loading and Empty State */
+
+.raw-loading,
+.raw-empty {
+  padding: 35px 15px;
+  color: #64748b;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+  .raw-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .raw-header h2 {
+    font-size: 22px;
+  }
+
+  .raw-header-icon {
+    width: 52px;
+    height: 52px;
+    font-size: 26px;
+  }
+
+  .raw-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .raw-form-section,
+  .raw-table-section {
+    padding: 17px;
+  }
+
+  .raw-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .raw-table-heading {
+    align-items: flex-start;
+  }
+
+  .raw-submit-btn {
+    width: 100%;
+  }
+}
+
+
+
+.raw-action-buttons {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.raw-edit-btn,
+.raw-delete-btn {
+  padding: 7px 13px;
+  border: none;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.raw-edit-btn {
+  background: #e8f0fe;
+  color: #2563eb;
+}
+
+.raw-edit-btn:hover {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.raw-delete-btn {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.raw-delete-btn:hover {
+  background: #dc2626;
+  color: #ffffff;
+}
