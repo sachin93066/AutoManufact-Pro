@@ -19,7 +19,8 @@ function UserManagement({ token }) {
   const [error, setError] = useState("");
   const [success, setSuccess] = useState("");
   const [editingId, setEditingId] = useState(null);
-  
+  const [showPassword, setShowPassword] = useState(false);
+
   const emptyForm = {
     name: "",
     username: "",
@@ -71,6 +72,7 @@ function UserManagement({ token }) {
   const resetForm = () => {
     setForm(emptyForm);
     setEditingId(null);
+    setShowPassword(false);
   };
 
   const handleSubmit = async (e) => {
@@ -140,8 +142,10 @@ function UserManagement({ token }) {
       role: user.role,
     });
 
+    setShowPassword(false);
     setError("");
     setSuccess("");
+
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
@@ -237,19 +241,63 @@ function UserManagement({ token }) {
               />
             </div>
 
+            {/* Password with visible Show / Hide button */}
             <div className="user-field">
               <label>
                 Password {editingId ? "(Leave blank to keep current)" : "*"}
               </label>
-              <input
-                type="password"
-                name="password"
-                placeholder={editingId ? "Optional new password" : "Minimum 8 characters"}
-                value={form.password}
-                onChange={handleChange}
-                required={!editingId}
-                minLength={8}
-              />
+
+              <div
+                style={{
+                  display: "flex",
+                  alignItems: "stretch",
+                  gap: "8px",
+                  width: "100%",
+                }}
+              >
+                <input
+                  type={showPassword ? "text" : "password"}
+                  name="password"
+                  placeholder={
+                    editingId
+                      ? "Optional new password"
+                      : "Minimum 8 characters"
+                  }
+                  value={form.password}
+                  onChange={handleChange}
+                  required={!editingId}
+                  minLength={8}
+                  style={{
+                    flex: 1,
+                    minWidth: 0,
+                    width: "100%",
+                    boxSizing: "border-box",
+                  }}
+                />
+
+                <button
+                  type="button"
+                  onClick={() => setShowPassword((previous) => !previous)}
+                  style={{
+                    minWidth: "65px",
+                    padding: "0 12px",
+                    border: "1px solid #bfdbfe",
+                    borderRadius: "8px",
+                    backgroundColor: "#eff6ff",
+                    color: "#2563eb",
+                    fontSize: "13px",
+                    fontWeight: "700",
+                    cursor: "pointer",
+                    display: "inline-flex",
+                    alignItems: "center",
+                    justifyContent: "center",
+                    visibility: "visible",
+                    opacity: 1,
+                  }}
+                >
+                  {showPassword ? "Hide" : "Show"}
+                </button>
+              </div>
             </div>
 
             <div className="user-field">
