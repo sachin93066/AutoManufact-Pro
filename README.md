@@ -237,7 +237,25 @@ $env:SECRET_KEY="your_strong_secret_key"
 
 Replace the database credentials with your own local MySQL configuration.
 
-Ensure that the required application tables are created in the database before running the backend.
+Import the database structure from the included `automanu_db.sql` file.
+
+Using MySQL Workbench:
+
+1. Open MySQL Workbench and connect to your local MySQL Server.
+2. Create the database:
+
+   ```sql
+   CREATE DATABASE automanu_db;
+   ```
+
+3. Select **Server → Data Import**.
+4. Choose **Import from Self-Contained File**.
+5. Browse and select the `automanu_db.sql` file from the project folder.
+6. Under Default Target Schema, select `automanu_db`.
+7. Click **Start Import**.
+8. Refresh the Schemas panel and verify that the application tables have been created.
+
+**Note:** The SQL file contains database structure only. It does not include existing user accounts or sample records. Create the initial admin account using the `create_admin.py` script after configuring the backend.
 
 ### 5. Start Flask Backend
 
