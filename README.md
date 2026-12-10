@@ -1,16 +1,294 @@
-# React + Vite
+# 🚗 AutoManufact Pro
+### Automobile Manufacturing & Production Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+AutoManufact Pro is a web-based automobile manufacturing management system designed to manage and monitor different activities of an automobile production department.
 
-Currently, two official plugins are available:
+The system provides a centralized platform to manage vehicle models, production planning, production operations, quality inspections, raw materials, production reports, user accounts, and activity logs.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 📌 Project Overview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The main purpose of AutoManufact Pro is to simplify automobile manufacturing operations through a digital management system.
 
-## Expanding the ESLint configuration
+It helps administrators and department staff organize production-related information, monitor manufacturing activities, manage resources, and maintain operational records.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🎯 Project Objectives
+
+- Digitize automobile manufacturing operations.
+- Manage vehicle models and their information.
+- Plan and monitor production activities.
+- Track production quantities and shifts.
+- Maintain quality inspection records.
+- Monitor raw material availability.
+- Generate production reports.
+- Manage employees and user roles.
+- Maintain activity logs for important operations.
+
+## 🛠️ Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend development |
+| JavaScript | Application logic |
+| HTML5 | Web page structure |
+| CSS3 | Styling and responsive UI |
+| Python | Backend programming |
+| Flask | REST API development |
+| MySQL | Database management |
+| Git & GitHub | Version control and source code hosting |
+
+## 📦 Main Modules
+
+### 1. Dashboard
+- Displays important manufacturing information.
+- Provides an overview of vehicles, production plans, production records, quality inspections, and raw materials.
+
+### 2. Vehicle Models Management
+- Add new vehicle models.
+- View vehicle model information.
+- Edit existing model details.
+- Delete vehicle model records.
+
+### 3. Production Planning
+- Create production plans.
+- Select vehicle models.
+- Set target production quantities.
+- Manage production dates and plan status.
+
+### 4. Production Management
+- Maintain production records.
+- Track produced quantities.
+- Manage production shifts.
+- Update production status and remarks.
+
+### 5. Quality Inspection
+- Record inspected quantities.
+- Track passed and rejected quantities.
+- Maintain defect details.
+- Monitor inspection results.
+
+### 6. Raw Material Management
+- Add and manage raw materials.
+- Maintain material codes and units.
+- Track available quantities.
+- Set minimum stock quantities.
+
+### 7. Production Reports
+- View production-related information.
+- Monitor manufacturing performance.
+- Review production records and reports.
+
+### 8. Activity Logs
+- Maintain records of important system activities.
+- Track Create, Update, and Delete operations.
+- Review activity history.
+
+### 9. User Management
+- Create employee accounts.
+- Manage user information.
+- Edit and delete user accounts.
+- Assign roles to users.
+- Securely store password hashes.
+
+## 🔐 Authentication & User Roles
+
+The system includes login and logout functionality.
+
+Supported user roles:
+
+- Admin
+- Production Manager
+- Supervisor
+- Quality Inspector
+- Store Manager
+
+User passwords are stored using password hashing.
+
+## ✨ Key Features
+
+- Professional dashboard interface.
+- Modular application structure.
+- React-based frontend.
+- Flask REST API backend.
+- MySQL database integration.
+- CRUD operations.
+- User account management.
+- Production and quality tracking.
+- Raw material monitoring.
+- Activity logging.
+- Role-based user management.
+
+## 📁 Project Structure
+
+```text
+AutoManufact-Pro/
+│
+├── backend/
+│   ├── app.py
+│   ├── db.py
+│   ├── create_admin.py
+│   └── requirements.txt
+│
+├── public/
+│
+├── src/
+│   ├── ActivityLogs.jsx
+│   ├── Dashboard.jsx
+│   ├── Login.jsx
+│   ├── VehicleModels.jsx
+│   ├── ProductionPlanning.jsx
+│   ├── ProductionManagement.jsx
+│   ├── QualityInspection.jsx
+│   ├── RawMaterialManagement.jsx
+│   ├── ProductionReports.jsx
+│   ├── UserManagement.jsx
+│   ├── App.jsx
+│   └── CSS files
+│
+├── index.html
+├── package.json
+├── package-lock.json
+├── vite.config.js
+└── README.md
+```
+
+## ⚙️ Installation & Setup
+
+### Prerequisites
+
+Install the following software before running the project:
+
+- Node.js and npm
+- Python
+- MySQL Server
+- Git
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/sachin93066/AutoManufact-Pro.git
+```
+
+Navigate to the project folder:
+
+```bash
+cd AutoManufact-Pro
+```
+
+### 2. Frontend Setup
+
+Install frontend dependencies:
+
+```bash
+npm install
+```
+
+Start the React development server:
+
+```bash
+npm run dev
+```
+
+### 3. Backend Setup
+
+Open another terminal and navigate to the backend folder:
+
+```bash
+cd backend
+```
+
+Create a Python virtual environment:
+
+```bash
+python -m venv venv
+```
+
+Activate the virtual environment on Windows PowerShell:
+
+```powershell
+.\venv\Scripts\Activate.ps1
+```
+
+Install backend dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Database Configuration
+
+Create a MySQL database:
+
+```sql
+CREATE DATABASE automanu_db;
+```
+
+Configure the database connection using environment variables:
+
+```powershell
+$env:DB_HOST="localhost"
+$env:DB_USER="root"
+$env:DB_PASSWORD="your_mysql_password"
+$env:DB_NAME="automanu_db"
+$env:DB_PORT="3306"
+$env:SECRET_KEY="your_strong_secret_key"
+```
+
+Replace the database credentials with your own local MySQL configuration.
+
+Ensure that the required application tables are created in the database before running the backend.
+
+### 5. Start Flask Backend
+
+From the backend folder, run:
+
+```bash
+python app.py
+```
+
+The backend runs locally at:
+
+```text
+http://127.0.0.1:5000
+```
+
+API base URL:
+
+```text
+http://127.0.0.1:5000/api
+```
+
+## 🔗 GitHub Repository
+
+Source Code:
+
+https://github.com/sachin93066/AutoManufact-Pro
+
+## 🚀 Deployment Status
+
+- Source code successfully uploaded to GitHub.
+- Local frontend and backend functionality tested.
+- Cloud database and live deployment are planned for a future stage.
+
+## 👨‍💻 Project Information
+
+**Project Name:** AutoManufact Pro
+
+**Project Domain:** Automobile Manufacturing
+
+**Department:** Production / Manufacturing
+
+**Project Type:** Full Stack Web Application
+
+**Frontend:** React.js
+
+**Backend:** Python Flask
+
+**Database:** MySQL
+
+---
+
+### Thank You
+
+Thank you for visiting the AutoManufact Pro project repository!
